@@ -1,6 +1,6 @@
 {
   "manifest_schema_version": 3,
-  "sdk_version": "5.9.19",
+  "sdk_version": "6.21.0",
   "app_id": "aidentika-connector",
   "version": "0.1.0",
   "name": "Aidentika Connector",
@@ -3493,7 +3493,7 @@
   "signals": [],
   "schedules": [],
   "required_scopes": [],
-  "icon_size_bytes": 299,
+  "icon_size_bytes": 507,
   "lifecycle": {
     "health_check": {
       "interval_sec": 60
@@ -3511,40 +3511,37 @@
   ],
   "panels": [
     {
-      "panel_id": "secrets",
-      "slot": "right",
-      "title": "Secrets",
-      "tree": {},
-      "icon": "KeyRound",
-      "refresh": "manual",
-      "center_overlay": false
-    },
-    {
       "panel_id": "aid_results",
       "slot": "left",
       "title": "Aidentika",
       "tree": {},
-      "icon": "\ud83e\ude84",
+      "icon": "🪄",
       "refresh": "manual",
-      "center_overlay": false
+      "center_overlay": false,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60
     },
     {
       "panel_id": "aid_detail",
       "slot": "center",
       "title": "Result detail",
       "tree": {},
-      "icon": "\ud83d\udd0e",
+      "icon": "🔎",
       "refresh": "manual",
-      "center_overlay": true
+      "center_overlay": true,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60
     },
     {
       "panel_id": "aid_settings",
       "slot": "center",
       "title": "App settings",
       "tree": {},
-      "icon": "\u2699\ufe0f",
+      "icon": "⚙️",
       "refresh": "manual",
-      "center_overlay": true
+      "center_overlay": true,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60
     }
   ]
 }
